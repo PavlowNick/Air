@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
 
-        int x = 22120;
+        int x = 19423;
         int i = 20;
 
         System.out.println(x / i);
@@ -13,5 +13,8 @@ public class Main {
         // Рассчитываете количество бонусных миль, используя
         // значения заведённых переменных. Ответ сохраняете в
         // новую переменную и выводите на экран
+
+        int c = 971;
+
     }
 }
