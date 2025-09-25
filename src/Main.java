@@ -6,7 +6,7 @@ public class Main {
         int bonus = TicketPrices / i;
 
         System.out.println("Стоимость билета: " + TicketPrices + " руб.");
-        System.out.println("Бонусы: " + bonus);
+        System.out.println("Бонусные мили: " + bonus);
 
 
     }
